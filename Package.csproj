@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <DefineConstants>$(DefineConstants);CORE</DefineConstants>
+    <Orbis>LibOrbisPkg-223b1a2a6640bd7385c6ee264e401b94972da7b8</Orbis>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Orbis)/LibOrbisPkg/**/*.cs"
+             Exclude="$(Orbis)/LibOrbisPkg/**/AssemblyInfo.cs;$(Orbis)/LibOrbisPkg/**/PfsProperties.cs;$(Orbis)/LibOrbisPkg/obj/**" />
+    <Compile Include="$(Orbis)/LibOrbisPkgTests/TestHelper.cs" />
+    <Compile Include="PfsProperties.cs;MenuPatch.cs;Program.cs" />
+  </ItemGroup>
+</Project>

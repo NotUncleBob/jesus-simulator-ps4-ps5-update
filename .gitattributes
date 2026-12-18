@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.a8 binary
+changeinfo.xml -text whitespace=cr-at-eol
